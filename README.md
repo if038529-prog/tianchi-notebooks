@@ -6,6 +6,7 @@
 ---
 
 ## 📊 天池二手车价格预测（主项目）
+赛题理解：https://tianchi.aliyun.com/notebook/95456?lang=en-us
 
 ### 🎯 核心 Notebook（手机点击直接学习）
 | 序号 | 方案名称 | 链接 | 重点学习 |
