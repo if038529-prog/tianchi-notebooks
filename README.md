@@ -1,19 +1,16 @@
-# 🎯 竞赛学习笔记 | iona f
 
-**天池数据竞赛 | 数学建模 | 互联网+**  
-*3个月从新手到拿奖计划 | 2026.3.29启动*
+# 竞赛学习笔记
 
----
+## 📚 天池二手车价格预测
 
-## 📊 天池二手车价格预测（主项目）
-赛题理解：https://tianchi.aliyun.com/notebook/95456?lang=en-us
+### 核心 Notebook（随时点击查看）
+- [学习赛 Baseline](https://tianchi.aliyun.com/notebook/815779)
+- [Top10方案分享](https://tianchi.aliyun.com/forum/post/934261) 
+- [特征工程实战](https://tianchi.aliyun.com/notebook/其他链接)
 
-### 🎯 核心 Notebook（手机点击直接学习）
-| 序号 | 方案名称 | 链接 | 重点学习 |
-|------|----------|------|----------|
-| 1 | **学习赛 Baseline** | [打开学习](https://tianchi.aliyun.com/notebook/815779) | 数据清洗、基线模型 |
-| 2 | **Top10方案(MAE:411)** | [打开Top方案](https://tianchi.aliyun.com/forum/post/934261) | 特征工程、模型融合 |
-| 3 | **特征工程实战** | [添加中...] | 交叉特征、时间特征 |
+### 📝 第1周学习重点
+
+
 
 ### 📈 我的学习进度（打勾记录）
 - [ ] Week1：数据清洗
